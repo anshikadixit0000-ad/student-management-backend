@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Login</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/static/css/login.css">
+    <link rel="stylesheet" href="/static/css/toast.css">
+</head>
+
+<body>
+
+<div class="auth-container">
+
+    <!-- Decorative Circle -->
+    <div class="circle-left"></div>
+    <div class="circle-right"></div>
+
+    <!-- Login Card -->
+    <div class="login-card">
+
+        <!-- Top Image -->
+        <div class="login-image">
+
+            <img src="/static/image/graduation.jpg" alt="Graduation">
+
+        </div>
+
+        <!-- Heading -->
+
+        <h1>Student Login</h1>
+
+        <p class="subtitle">
+            Welcome Back! Please login to continue.
+        </p>
+
+        <!-- Form -->
+
+        <form id="loginForm">
+
+            <!-- Email -->
+
+            <div class="input-box">
+
+                <i class="bi bi-envelope-fill"></i>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter Email"
+                    required>
+
+            </div>
+
+            <!-- Password -->
+
+            <div class="input-box">
+
+                <i class="bi bi-lock-fill"></i>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter Password"
+                    required>
+
+            </div>
+
+            <!-- Forgot Password -->
+
+            <div class="forgot">
+
+                <a href="#">Forgot Password?</a>
+
+            </div>
+
+            <!-- Button -->
+
+            <button
+                type="submit"
+                class="login-btn">
+
+                Login
+                <i class="bi bi-arrow-right"></i>
+
+            </button>
+
+        </form>
+
+        <!-- Divider -->
+
+        <div class="divider">
+
+            <span>OR</span>
+
+        </div>
+
+        <!-- Register -->
+
+        <div class="register-link">
+
+            Don't have an account?
+
+            <a href="/register">
+
+                Register
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+<div id="toast-container"></div>
+
+
+<script src="/static/js/toast.js"></script>
+
+<script src="/static/js/login.js"></script>
+
+</body>
+
+</html>

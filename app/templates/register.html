@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account</title>
+
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/static/css/register.css">
+    <link rel="stylesheet" href="/static/css/toast.css">
+
+</head>
+
+
+<body>
+
+
+<div class="auth-container">
+
+
+    <!-- Background Decorations -->
+
+    <div class="circle-left"></div>
+
+    <div class="circle-right"></div>
+
+
+
+    <!-- Register Card -->
+
+    <div class="login-card">
+
+
+
+
+
+
+        <!-- Heading -->
+
+        <h1>Create Account</h1>
+
+
+        <p class="subtitle">
+
+            Register to access the Student Management System.
+
+        </p>
+
+
+
+
+        <!-- Register Form -->
+
+        <form id="registerForm">
+
+
+
+            <!-- Full Name -->
+
+            <div class="input-box">
+
+                <i class="bi bi-person-fill"></i>
+
+                <input
+                    type="text"
+                    id="username"
+                    name="username"
+                    placeholder="Full Name"
+                    required>
+
+            </div>
+
+
+
+
+            <!-- Email -->
+
+            <div class="input-box">
+
+                <i class="bi bi-envelope-fill"></i>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Email Address"
+                    required>
+
+            </div>
+
+
+
+
+
+
+
+
+            <!-- Password -->
+
+            <div class="input-box">
+
+                <i class="bi bi-lock-fill"></i>
+
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Password"
+                    required>
+
+            </div>
+
+
+
+
+            <!-- Confirm Password -->
+
+            <div class="input-box">
+
+                <i class="bi bi-shield-lock-fill"></i>
+
+                <input
+                    type="password"
+                    id="confirm_password"
+                    name="confirm_password"
+                    placeholder="Confirm Password"
+                    required>
+
+            </div>
+
+
+
+
+            <!-- Role -->
+
+            <div class="input-box">
+
+                <i class="bi bi-mortarboard-fill"></i>
+
+
+                <select id="role" name="role">
+
+
+                    <option value="Student">
+                        Student
+                    </option>
+
+
+                    <option value="Teacher">
+                        Teacher
+                    </option>
+
+
+                    <option value="Admin">
+                        Admin
+                    </option>
+
+
+                </select>
+
+
+            </div>
+
+
+
+
+
+            <!-- Register Button -->
+
+            <button
+                type="submit"
+                class="login-btn">
+
+
+                Register
+
+
+                <i class="bi bi-arrow-right"></i>
+
+
+            </button>
+
+
+
+        </form>
+
+
+
+
+
+        <!-- Divider -->
+
+        <div class="divider">
+
+            <span>OR</span>
+
+        </div>
+
+
+
+
+
+        <!-- Login Link -->
+
+
+        <div class="register-link">
+
+
+            Already have an account?
+
+
+            <a href="/login">
+
+                Login
+
+            </a>
+
+
+        </div>
+
+
+
+    </div>
+
+
+
+</div>
+
+
+
+
+<!-- JavaScript -->
+ 
+<div id="toast-container"></div>
+
+
+<script src="/static/js/toast.js"></script>
+<script src="/static/js/register.js"></script>
+
+
+</body>
+
+</html>

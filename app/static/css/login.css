@@ -1,0 +1,616 @@
+/*=========================
+    GOOGLE FONT
+=========================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+
+/*=========================
+    RESET
+=========================*/
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+
+}
+
+
+
+body{
+
+    background:linear-gradient(135deg,#FFF9EF,#FFE3AE);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow-x:hidden;
+
+    position:relative;
+
+}
+
+
+
+/*=========================
+    BACKGROUND SHAPES
+=========================*/
+
+
+.circle-left{
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    background:#FFD27D;
+
+    border-radius:50%;
+
+    left:-220px;
+
+    bottom:-220px;
+
+    opacity:.45;
+
+}
+
+
+
+.circle-right{
+
+
+    position:absolute;
+
+    width:300px;
+
+    height:300px;
+
+    background:#FFD27D;
+
+    border-radius:50%;
+
+    top:-150px;
+
+    right:-120px;
+
+    opacity:.45;
+
+}
+
+
+
+/*=========================
+    CONTAINER
+=========================*/
+
+
+.auth-container{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+    position:relative;
+
+}
+
+
+
+/*=========================
+    CARD
+=========================*/
+
+
+.login-card{
+
+
+    width:420px;
+
+    max-width:100%;
+
+    background:#ffffff;
+
+    border-radius:35px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+
+    position:relative;
+
+    animation:fadeUp .8s ease;
+
+
+}
+
+
+
+/*=========================
+    IMAGE
+=========================*/
+
+
+.login-image{
+
+    width:150px;
+
+    height:150px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+.login-image img{
+
+
+    width:140px;
+
+    transition:.4s;
+
+}
+
+
+
+.login-image img:hover{
+
+
+    transform:scale(1.08) rotate(-5deg);
+
+}
+
+
+
+/*=========================
+    TITLE
+=========================*/
+
+
+.login-card h1{
+
+
+    margin-top:10px;
+
+    color:#222;
+
+    font-size:34px;
+
+    font-weight:700;
+
+
+}
+
+
+
+.subtitle{
+
+
+    margin-top:8px;
+
+    color:#888;
+
+    font-size:14px;
+
+    margin-bottom:25px;
+
+
+}
+
+
+
+/*=========================
+    INPUT BOX
+=========================*/
+
+
+.input-box{
+
+
+    width:100%;
+
+    height:55px;
+
+    margin:16px 0;
+
+    position:relative;
+
+
+}
+
+
+
+.input-box i{
+
+
+    position:absolute;
+
+    left:18px;
+
+    top:18px;
+
+    color:#C58B00;
+
+    font-size:18px;
+
+    z-index:2;
+
+
+}
+
+
+
+.input-box input,
+.input-box select{
+
+
+    width:100%;
+
+    height:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:#F4F4F4;
+
+    border-radius:15px;
+
+    padding-left:50px;
+
+    padding-right:15px;
+
+    font-size:15px;
+
+    color:#333;
+
+    transition:.3s;
+
+
+}
+
+
+
+.input-box input::placeholder{
+
+
+    color:#999;
+
+
+}
+
+
+
+.input-box select{
+
+
+    cursor:pointer;
+
+    appearance:none;
+
+
+}
+
+
+
+.input-box input:focus,
+.input-box select:focus{
+
+
+    background:white;
+
+    border:2px solid #F4B53F;
+
+    box-shadow:0 0 15px rgba(244,181,63,.3);
+
+
+}
+
+
+
+/*=========================
+    BUTTON
+=========================*/
+
+
+.login-btn{
+
+
+    width:100%;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#F4B53F;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    margin-top:10px;
+
+    transition:.3s;
+
+
+}
+
+
+
+.login-btn:hover{
+
+
+    background:#E89C00;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(244,181,63,.45);
+
+
+}
+
+
+
+.login-btn i{
+
+
+    margin-left:8px;
+
+
+}
+
+
+
+/*=========================
+    DIVIDER
+=========================*/
+
+
+.divider{
+
+
+    margin:28px 0;
+
+    position:relative;
+
+
+}
+
+
+
+.divider::before{
+
+
+    content:"";
+
+    width:100%;
+
+    height:1px;
+
+    background:#ddd;
+
+    position:absolute;
+
+    top:50%;
+
+    left:0;
+
+
+}
+
+
+
+.divider span{
+
+
+    background:white;
+
+    padding:0 15px;
+
+    position:relative;
+
+    color:#999;
+
+}
+
+
+
+/*=========================
+    LINKS
+=========================*/
+
+
+.register-link{
+
+
+    font-size:15px;
+
+    color:#555;
+
+
+}
+
+
+
+.register-link a{
+
+
+    color:#E89C00;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+
+}
+
+
+
+.register-link a:hover{
+
+
+    text-decoration:underline;
+
+
+}
+
+
+
+/*=========================
+    ANIMATION
+=========================*/
+
+
+@keyframes fadeUp{
+
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+
+}
+
+
+
+/*=========================
+    MOBILE RESPONSIVE
+=========================*/
+
+
+@media(max-width:768px){
+
+
+    body{
+
+        overflow:auto;
+
+    }
+
+
+    .login-card{
+
+
+        width:95%;
+
+        padding:30px 25px;
+
+
+    }
+
+
+
+    .login-image{
+
+
+        width:120px;
+
+        height:120px;
+
+
+    }
+
+
+
+    .login-image img{
+
+
+        width:110px;
+
+
+    }
+
+
+
+    .login-card h1{
+
+
+        font-size:28px;
+
+
+    }
+
+
+}
+
+
+
+@media(max-width:400px){
+
+
+    .login-card{
+
+
+        padding:25px 18px;
+
+
+    }
+
+
+
+    .login-card h1{
+
+
+        font-size:24px;
+
+
+    }
+
+
+
+    .subtitle{
+
+
+        font-size:13px;
+
+
+    }
+
+
+}

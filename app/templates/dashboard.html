@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Management Dashboard</title>
+
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet" href="/static/css/dashboard.css">
+    <link rel="stylesheet" href="/static/css/toast.css">
+
+
+</head>
+
+
+<body>
+
+
+
+<!-- =========================
+        SIDEBAR
+========================= -->
+
+
+<div class="sidebar">
+
+
+    <div class="logo">
+
+        <h2>SMS</h2>
+
+    </div>
+
+
+
+    <ul class="menu">
+
+
+        <li class="active">
+
+            <a href="/dashboard">
+
+                <i class="bi bi-speedometer2"></i>
+
+                <span>Dashboard</span>
+
+            </a>
+
+        </li>
+
+
+
+
+        <li>
+
+            <a href="/students">
+
+                <i class="bi bi-people-fill"></i>
+
+                <span>Students</span>
+
+            </a>
+
+        </li>
+
+
+
+
+
+        <li>
+
+            <a href="/teachers">
+
+                <i class="bi bi-person-badge-fill"></i>
+
+                <span>Teachers</span>
+
+            </a>
+
+        </li>
+
+
+
+
+
+        <li>
+
+            <a href="/courses">
+
+                <i class="bi bi-book-fill"></i>
+
+                <span>Courses</span>
+
+            </a>
+
+        </li>
+
+
+
+
+
+        <li>
+
+            <a href="/attendance">
+
+                <i class="bi bi-calendar-check-fill"></i>
+
+                <span>Attendance</span>
+
+            </a>
+
+        </li>
+
+
+
+
+
+        <li>
+
+            <a href="/settings">
+
+                <i class="bi bi-gear-fill"></i>
+
+                <span>Settings</span>
+
+            </a>
+
+        </li>
+
+
+
+
+
+        <li>
+
+            <a href="/logout">
+
+                <i class="bi bi-box-arrow-right"></i>
+
+                <span>Logout</span>
+
+            </a>
+
+        </li>
+
+
+
+    </ul>
+
+
+</div>
+
+
+
+
+
+<!-- =========================
+        MAIN CONTENT
+========================= -->
+
+
+<div class="main">
+
+
+
+    <!-- TOP BAR -->
+
+
+    <div class="topbar">
+
+
+        <div>
+
+            <h1>
+                Welcome, Admin 👋
+            </h1>
+
+            <p>
+                Manage your Student Management System
+            </p>
+
+        </div>
+
+
+
+
+        <div class="profile">
+
+
+            <img src="/static/images/profile.png"
+                 alt="Profile">
+
+
+
+            <div>
+
+
+                <h4>
+                    Admin
+                </h4>
+
+                <small>
+                    Administrator
+                </small>
+
+            </div>
+
+
+
+        </div>
+
+
+
+    </div>
+
+
+
+
+
+
+    <!-- =========================
+            STATISTICS CARDS
+    ========================= -->
+
+
+    <div class="cards">
+
+
+
+        <div class="card">
+
+
+            <i class="bi bi-people-fill"></i>
+
+
+            <h3>
+                500
+            </h3>
+
+
+            <p>
+                Total Students
+            </p>
+
+
+        </div>
+
+
+
+
+
+
+        <div class="card">
+
+
+            <i class="bi bi-person-badge-fill"></i>
+
+
+            <h3>
+                50
+            </h3>
+
+
+            <p>
+                Total Teachers
+            </p>
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="card">
+
+
+            <i class="bi bi-book-fill"></i>
+
+
+            <h3>
+                25
+            </h3>
+
+
+            <p>
+                Total Courses
+            </p>
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <div class="card">
+
+
+            <i class="bi bi-check-circle-fill"></i>
+
+
+            <h3>
+                95%
+            </h3>
+
+
+            <p>
+                Attendance
+            </p>
+
+
+        </div>
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+    <!-- =========================
+            STUDENT TABLE
+    ========================= -->
+
+
+    <div class="table-box">
+
+
+        <h2>
+            Recent Students
+        </h2>
+
+
+
+
+        <table>
+
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Name</th>
+
+                    <th>Email</th>
+
+                    <th>Course</th>
+
+                    <th>Status</th>
+
+
+                </tr>
+
+
+            </thead>
+
+
+
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>1</td>
+
+                    <td>Anshika Dixit</td>
+
+                    <td>anshika@gmail.com</td>
+
+                    <td>B.Tech AIML</td>
+
+                    <td>
+                        <button class="btn">
+                            Active
+                        </button>
+                    </td>
+
+
+                </tr>
+
+
+
+
+
+                <tr>
+
+                    <td>2</td>
+
+                    <td>Rahul Sharma</td>
+
+                    <td>rahul@gmail.com</td>
+
+                    <td>B.Tech CSE</td>
+
+                    <td>
+                        <button class="btn">
+                            Active
+                        </button>
+                    </td>
+
+
+                </tr>
+
+
+
+
+
+
+                <tr>
+
+                    <td>3</td>
+
+                    <td>Priya Singh</td>
+
+                    <td>priya@gmail.com</td>
+
+                    <td>B.Tech IT</td>
+
+                    <td>
+                        <button class="btn">
+                            Active
+                        </button>
+                    </td>
+
+
+                </tr>
+
+
+
+            </tbody>
+
+
+        </table>
+
+
+
+    </div>
+
+
+
+
+
+</div>
+
+
+<div id="toast-container"></div>
+
+
+<script src="/static/js/toast.js"></script>
+
+
+</body>
+
+</html>
